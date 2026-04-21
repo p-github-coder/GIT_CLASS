@@ -4,3 +4,65 @@
     box-sizing: border-box;
     font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
 }
+.navigation{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    box-shadow: 2px 3px 10px rgba(0,0,0,0.3);
+}
+.navigation ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+.navigation ul li a{
+    text-decoration: none;
+    color: black;
+}
+.hero_section{
+    background-image: linear-gradient(rgba(0,0,0,0.4)) , url(./images/office2.jpg);
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    background-position: center;
+    align-items: center;
+    background-position: center;
+}
+.hero_content{
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+.hero_content h2{
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+.hero_content p{
+    color: rgb(56, 56, 56);
+    margin-bottom: 20px;
+}
+.hero_btn_container{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.hero_btn_container button{
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 14px;  
+}
+.hero_btn1{
+    background-color: black;
+    color: white;
+}
+.hero_btn2{
+    background: none;
+}
+.hero_btn2:hover{
+    background-color: black;
+    color: white;
+}
